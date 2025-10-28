@@ -1,4 +1,6 @@
 import { Award, Users, CheckCircle2 } from "lucide-react";
+import windowTinting from "@/assets/window-tinting.jpg";
+import workshop from "@/assets/workshop.jpg";
 
 const About = () => {
   return (
@@ -14,7 +16,7 @@ const About = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div className="space-y-6">
               <div className="space-y-4">
                 <h3 className="text-2xl font-semibold text-foreground">
@@ -53,7 +55,25 @@ const About = () => {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 gap-6">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-border">
+              <img 
+                src={windowTinting} 
+                alt="Aplicação profissional de película automotiva SUNTEK" 
+                className="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-border order-2 md:order-1">
+              <img 
+                src={workshop} 
+                alt="Workshop PROAUTO ACESSÓRIOS" 
+                className="w-full h-full object-cover"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 gap-6 order-1 md:order-2">
               <div className="bg-gradient-to-br from-primary/10 to-primary/5 border border-primary/20 rounded-xl p-8 hover:border-primary/40 transition-all">
                 <Award className="h-12 w-12 text-primary mb-4" />
                 <h3 className="text-xl font-semibold mb-2 text-foreground">Autorizada SUNTEK</h3>

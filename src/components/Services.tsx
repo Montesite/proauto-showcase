@@ -1,5 +1,6 @@
 import { Shield, Volume2, Zap, Lock, Radio, Lightbulb } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import carAccessories from "@/assets/car-accessories.jpg";
 
 const Services = () => {
   const services = [
@@ -81,6 +82,27 @@ const Services = () => {
               </Card>
             );
           })}
+        </div>
+
+        {/* Featured Image Section */}
+        <div className="mt-16 max-w-5xl mx-auto">
+          <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-border">
+            <img 
+              src={carAccessories} 
+              alt="Interior de carro com acessórios premium instalados" 
+              className="w-full h-[400px] object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent flex items-end">
+              <div className="p-8">
+                <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+                  Tecnologia e conforto para seu veículo
+                </h3>
+                <p className="text-white/90 text-lg">
+                  Acessórios premium com instalação profissional
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div className="mt-16 max-w-4xl mx-auto bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 border border-primary/20 rounded-2xl p-8 md:p-12">
