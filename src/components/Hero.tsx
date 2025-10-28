@@ -27,7 +27,7 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center">
           {/* Logo */}
           <div className="mb-8 flex justify-center animate-fade-in">
-            <img src="/logo.png" alt="PROAUTO ACESSÓRIOS" className="h-56 md:h-64 w-auto" />
+            <img src="/logo.png" alt="PROAUTO ACESSÓRIOS" className="h-80 md:h-96 w-auto" />
           </div>
 
           {/* H1 - Company Name */}
