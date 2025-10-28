@@ -36,7 +36,7 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           {/* Black Semi-transparent Box */}
-          <div className="bg-black/10 backdrop-blur-md rounded-3xl p-8 md:p-12 border border-white/10">
+          <div className="bg-black/5 backdrop-blur-md rounded-3xl p-8 md:p-12 border border-white/5">
             {/* Logo */}
             <div className="mb-8 flex justify-center animate-fade-in">
               <img src="/logo.png" alt="PROAUTO ACESSÓRIOS" className="h-80 md:h-96 w-auto" />
