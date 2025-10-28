@@ -20,7 +20,7 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
-            <img src="/logo.png" alt="PROAUTO ACESSÓRIOS" className="h-12 sm:h-16 md:h-20 w-auto" />
+            <img src="/logo.png" alt="PROAUTO ACESSÓRIOS" className="h-44 sm:h-16 md:h-20 w-auto" />
           </div>
 
           {/* Desktop Navigation */}
