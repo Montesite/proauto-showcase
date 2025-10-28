@@ -51,11 +51,11 @@ const Services = () => {
   return (
     <section id="servicos" className="py-24 bg-secondary/30">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+        <div className="text-center mb-12 sm:mb-16">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
             Nossos serviços
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-4">
             Soluções completas em acessórios automotivos com qualidade e profissionalismo
           </p>
         </div>
@@ -85,19 +85,19 @@ const Services = () => {
         </div>
 
         {/* Featured Image Section */}
-        <div className="mt-16 max-w-5xl mx-auto">
+        <div className="mt-12 sm:mt-16 max-w-5xl mx-auto">
           <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-border">
             <img 
               src={carAccessories} 
               alt="Interior de carro com acessórios premium instalados" 
-              className="w-full h-[400px] object-cover"
+              className="w-full h-64 sm:h-80 md:h-[400px] object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent flex items-end">
-              <div className="p-8">
-                <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+              <div className="p-4 sm:p-6 md:p-8">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-2">
                   Tecnologia e conforto para seu veículo
                 </h3>
-                <p className="text-white/90 text-lg">
+                <p className="text-white/90 text-sm sm:text-base md:text-lg">
                   Acessórios premium com instalação profissional
                 </p>
               </div>

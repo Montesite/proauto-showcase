@@ -16,8 +16,8 @@ const Footer = () => {
 
   return (
     <footer className="bg-secondary/50 border-t border-border">
-      <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div className="container mx-auto px-4 py-8 sm:py-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {/* Company Info */}
           <div className="space-y-4">
             <h3 className="text-lg font-bold text-foreground">PROAUTO ACESSÓRIOS</h3>
@@ -108,8 +108,8 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-border text-center">
-          <p className="text-sm text-muted-foreground">
+        <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-border text-center">
+          <p className="text-xs sm:text-sm text-muted-foreground px-4">
             © {new Date().getFullYear()} PROAUTO ACESSÓRIOS. Todos os direitos reservados.
           </p>
         </div>
