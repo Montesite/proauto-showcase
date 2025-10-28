@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import heroBackground from "@/assets/hero-background.jpg";
 
 const Hero = () => {
   const scrollToContact = () => {
@@ -16,11 +17,20 @@ const Hero = () => {
   };
 
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-background via-secondary to-background pt-20">
+    <section id="inicio" className="relative min-h-screen flex items-center justify-center pt-20">
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroBackground})` }}
+      />
+      
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-black/70 to-black/80" />
+      
       {/* Decorative Elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-primary/20 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/20 rounded-full blur-3xl"></div>
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
@@ -36,7 +46,7 @@ const Hero = () => {
           </h1>
 
           {/* H2 - Company Description */}
-          <h2 className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto animate-fade-in leading-relaxed">
+          <h2 className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto animate-fade-in leading-relaxed">
             Empresa familiar desde 2010, especializada em acessórios automotivos de qualidade. Autorizada SUNTEK para películas automotivas premium.
           </h2>
 
@@ -56,7 +66,7 @@ const Hero = () => {
               onClick={scrollToContact}
               variant="outline" 
               size="lg"
-              className="border-primary/60 text-primary hover:bg-primary/10 hover:border-primary"
+              className="bg-white/10 border-white/60 text-white hover:bg-white hover:text-black hover:border-white"
             >
               Ver localização
             </Button>
@@ -64,17 +74,17 @@ const Hero = () => {
 
           {/* Info Cards */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 animate-fade-in">
-            <div className="bg-card/50 backdrop-blur-sm border border-border rounded-xl p-6 hover:border-primary/50 transition-all">
+            <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
               <div className="text-3xl font-bold text-primary mb-2">2010</div>
-              <div className="text-sm text-muted-foreground">Ano de fundação</div>
+              <div className="text-sm text-white/80">Ano de fundação</div>
             </div>
-            <div className="bg-card/50 backdrop-blur-sm border border-border rounded-xl p-6 hover:border-primary/50 transition-all">
+            <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
               <div className="text-3xl font-bold text-primary mb-2">SUNTEK</div>
-              <div className="text-sm text-muted-foreground">Autorizada oficial</div>
+              <div className="text-sm text-white/80">Autorizada oficial</div>
             </div>
-            <div className="bg-card/50 backdrop-blur-sm border border-border rounded-xl p-6 hover:border-primary/50 transition-all">
+            <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
               <div className="text-3xl font-bold text-primary mb-2">Qualidade</div>
-              <div className="text-sm text-muted-foreground">Produtos e serviços</div>
+              <div className="text-sm text-white/80">Produtos e serviços</div>
             </div>
           </div>
         </div>
