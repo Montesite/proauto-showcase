@@ -35,56 +35,59 @@ const Hero = () => {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          {/* Logo */}
-          <div className="mb-8 flex justify-center animate-fade-in">
-            <img src="/logo.png" alt="PROAUTO ACESSÓRIOS" className="h-80 md:h-96 w-auto" />
-          </div>
-
-          {/* H1 - Company Name */}
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-primary via-primary to-accent bg-clip-text text-transparent animate-fade-in">
-            PROAUTO ACESSÓRIOS
-          </h1>
-
-          {/* H2 - Company Description */}
-          <h2 className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto animate-fade-in leading-relaxed">
-            Empresa familiar desde 2010, especializada em acessórios automotivos de qualidade. Autorizada SUNTEK para películas automotivas premium.
-          </h2>
-
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in">
-            <Button 
-              asChild 
-              size="lg" 
-              className="bg-gradient-to-r from-primary to-primary hover:from-primary/90 hover:to-primary/90 text-primary-foreground shadow-lg hover:shadow-xl transition-all group"
-            >
-              <a href="https://wa.me/5517991628855" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
-                Fale conosco
-                <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </a>
-            </Button>
-            <Button 
-              onClick={scrollToContact}
-              variant="outline" 
-              size="lg"
-              className="bg-white/10 border-white/60 text-white hover:bg-white hover:text-black hover:border-white"
-            >
-              Ver localização
-            </Button>
-          </div>
-
-          {/* Info Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 animate-fade-in">
-            <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
-              <div className="text-3xl font-bold text-primary mb-2">2010</div>
-              <div className="text-sm text-white/80">Ano de fundação</div>
+          {/* Black Semi-transparent Box */}
+          <div className="bg-black/50 backdrop-blur-md rounded-3xl p-8 md:p-12 border border-white/10">
+            {/* Logo */}
+            <div className="mb-8 flex justify-center animate-fade-in">
+              <img src="/logo.png" alt="PROAUTO ACESSÓRIOS" className="h-80 md:h-96 w-auto" />
             </div>
-            <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
-              <div className="text-3xl font-bold text-primary mb-2">SUNTEK</div>
-              <div className="text-sm text-white/80">Autorizada oficial</div>
+
+            {/* H1 - Company Name */}
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-primary via-primary to-accent bg-clip-text text-transparent animate-fade-in">
+              PROAUTO ACESSÓRIOS
+            </h1>
+
+            {/* H2 - Company Description */}
+            <h2 className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto animate-fade-in leading-relaxed">
+              Empresa familiar desde 2010, especializada em acessórios automotivos de qualidade. Autorizada SUNTEK para películas automotivas premium.
+            </h2>
+
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in">
+              <Button 
+                asChild 
+                size="lg" 
+                className="bg-gradient-to-r from-primary to-primary hover:from-primary/90 hover:to-primary/90 text-primary-foreground shadow-lg hover:shadow-xl transition-all group"
+              >
+                <a href="https://wa.me/5517991628855" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
+                  Fale conosco
+                  <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                </a>
+              </Button>
+              <Button 
+                onClick={scrollToContact}
+                variant="outline" 
+                size="lg"
+                className="bg-white/10 border-white/60 text-white hover:bg-white hover:text-black hover:border-white"
+              >
+                Ver localização
+              </Button>
             </div>
-            <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
-              <div className="text-3xl font-bold text-primary mb-2">Qualidade</div>
-              <div className="text-sm text-white/80">Produtos e serviços</div>
+
+            {/* Info Cards */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 animate-fade-in">
+              <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
+                <div className="text-3xl font-bold text-primary mb-2">2010</div>
+                <div className="text-sm text-white/80">Ano de fundação</div>
+              </div>
+              <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
+                <div className="text-3xl font-bold text-primary mb-2">SUNTEK</div>
+                <div className="text-sm text-white/80">Autorizada oficial</div>
+              </div>
+              <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:border-primary/50 transition-all">
+                <div className="text-3xl font-bold text-primary mb-2">Qualidade</div>
+                <div className="text-sm text-white/80">Produtos e serviços</div>
+              </div>
             </div>
           </div>
         </div>
