@@ -33,6 +33,24 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <style id="ms-ajuste-layout">#root section:has(h1){min-height:100vh!important;min-height:100svh!important;height:auto!important;box-sizing:border-box!important}
+
+#root section:has(h1)>div.container{padding-top:2vh!important;padding-bottom:2vh!important}
+#root section:has(h1) div.border{padding-top:clamp(10px,3vh,48px)!important;padding-bottom:clamp(10px,3vh,48px)!important}
+#root section:has(h1) div.mb-6.flex{margin-bottom:2vh!important}
+#root section:has(h1) div.mb-6 img{height:min(20rem,34vh)!important;width:auto!important;margin:-7vh 0!important}
+#root section:has(h1) h1{font-size:clamp(1.7rem,min(8vh,8vw),4.5rem)!important;line-height:1.08!important;margin-bottom:2vh!important}
+#root section:has(h1) h2{font-size:clamp(.85rem,2.5vh,1.5rem)!important;line-height:1.45!important;margin-bottom:2.6vh!important}
+#root section:has(h1) h2~div.grid{margin-top:3vh!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+#root section:has(h1) h2~div.grid>div{grid-column:auto!important;padding:1.4vh 6px!important}
+#root section:has(h1) h2~div.grid>div>*{line-height:1.25!important;margin:0!important}
+@media (max-width:639px){
+#root section:has(h1) h2~div.grid>div>*{font-size:12px!important}
+#root section:has(h1) h2~div.grid>div>*:first-child{font-size:15px!important}
+#root section:has(h1) h2~div.flex{flex-direction:row!important;gap:8px!important}
+#root section:has(h1) h2~div.flex>*{padding-left:16px!important;padding-right:16px!important}
+}
+</style>
   </head>
 
   <body>
